@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<script>
+    function minArray(arr) {
+        if (arr.length === 0) return -1;
+
+        let min = arr[0];
+        for (let i = 1; i < arr.length; i++) {
+            if (arr[i] < min) {
+                min = arr[i];
+            }
+        }
+        return min;
+    }
+
+    let array1 = [];
+    let result = minArray(array1);
+    console.log("mảng rỗng");
+
+    let array2 = [7, 12, 6, 9, 20, 56, 89];
+    result = minArray(array2);
+    console.log(result);
+
+    let array3 = [0, -1, 0, -3, 0, 0];
+    result = minArray(array3);
+    console.log(result);
+</script>
+
+</body>
+</html>
